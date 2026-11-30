@@ -1,0 +1,17 @@
+# Executables and compiler artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# VS Code / IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
